@@ -1,5 +1,6 @@
 {
   "name": "pr-review-marketplace",
+  "description": "Local marketplace hosting the pr-review-responder workflow plugin.",
   "owner": {
     "name": "Hassan Rouissi",
     "email": "hrouissi@thenextclick.com"
@@ -7,10 +8,7 @@
   "plugins": [
     {
       "name": "pr-review-responder",
-      "source": {
-        "source": "local",
-        "path": "."
-      },
+      "source": "./",
       "description": "Handle a pasted PR review end-to-end: honest analysis, plan, validation gate, execute, commit, and post a single reply on the PR."
     }
   ]
