@@ -7,7 +7,10 @@
   "plugins": [
     {
       "name": "pr-review-responder",
-      "source": ".",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
       "description": "Handle a pasted PR review end-to-end: honest analysis, plan, validation gate, execute, commit, and post a single reply on the PR."
     }
   ]
