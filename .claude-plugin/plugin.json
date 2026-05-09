@@ -1,0 +1,10 @@
+{
+  "name": "pr-review-responder",
+  "version": "1.0.0",
+  "description": "End-to-end workflow for handling a pasted PR review: honest analysis, plan, validation gate, execute, commit, and post a single reply on the PR.",
+  "author": {
+    "name": "Hassan Rouissi",
+    "email": "hrouissi@thenextclick.com"
+  },
+  "keywords": ["pr-review", "code-review", "github", "workflow"]
+}

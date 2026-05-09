@@ -1,0 +1,14 @@
+{
+  "name": "pr-review-marketplace",
+  "owner": {
+    "name": "Hassan Rouissi",
+    "email": "hrouissi@thenextclick.com"
+  },
+  "plugins": [
+    {
+      "name": "pr-review-responder",
+      "source": ".",
+      "description": "Handle a pasted PR review end-to-end: honest analysis, plan, validation gate, execute, commit, and post a single reply on the PR."
+    }
+  ]
+}
